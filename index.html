@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Party Pooper · Timeline</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="locked">
+<div class="wrap" id="app">
+  <nav class="nav">
+    <a class="brand" href="index.html"><i>PP</i><span id="brandName">Party Pooper</span></a>
+    <div class="nav-links"><a href="index.html" class="on">Timeline</a><a href="tasks.html">Gestione task</a></div>
+  </nav>
+
+  <div id="main" class="hidden">
+    <header class="top">
+      <div>
+        <div class="eyebrow">Timeline di sviluppo</div>
+        <h1>Dove siamo e cosa arriva</h1>
+        <p class="lede" id="lede"></p>
+      </div>
+    </header>
+    <div id="banners"></div>
+    <div class="toolbar">
+      <div class="filters">
+        <select id="fMember" aria-label="Filtra per persona"></select>
+        <input id="fSearch" type="search" placeholder="Cerca…" aria-label="Cerca">
+        <span id="fDeps" class="chips"></span>
+      </div>
+      <div class="filters">
+        <button class="btn sm" id="zOut" title="Riduci">−</button>
+        <button class="btn sm" id="zIn" title="Ingrandisci">+</button>
+        <button class="btn sm" id="goToday">Oggi</button>
+      </div>
+    </div>
+    <div class="board"><div class="board-scroll" id="boardScroll"><div class="grid" id="grid"></div></div></div>
+    <div class="legend">
+      <span><i style="width:2px;height:14px;background:var(--today)"></i>Oggi</span>
+      <span><i style="width:0;height:14px;border-left:2px dashed var(--key)"></i>Build / consegna</span>
+      <span><i style="width:10px;height:10px;transform:rotate(45deg);background:var(--muted)"></i>Scadenza di un giorno</span>
+      <span>Barra sotto il blocco = sotto-task completate</span>
+      <span>Clicca un blocco per i dettagli</span>
+    </div>
+  </div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+
+<script src="assets/core.js"></script>
+<script src="assets/timeline.js"></script>
+</body>
+</html>

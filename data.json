@@ -1,0 +1,447 @@
+{
+  "version": 1,
+  "project": {
+    "name": "Party Pooper",
+    "subtitle": "Timeline e task manager"
+  },
+  "updatedAt": "2026-12-21T11:51:01",
+  "departments": [
+    {
+      "id": "general",
+      "name": "Generale"
+    },
+    {
+      "id": "design",
+      "name": "Design"
+    },
+    {
+      "id": "programming",
+      "name": "Programming"
+    },
+    {
+      "id": "art",
+      "name": "Art"
+    }
+  ],
+  "members": [
+    {
+      "id": "gr",
+      "name": "Giovanni",
+      "role": "PM, creative director · UI design, UI/shader/anim programming",
+      "departments": [
+        "design",
+        "programming"
+      ]
+    },
+    {
+      "id": "da",
+      "name": "Designer A",
+      "role": "Level, concept, testing",
+      "departments": [
+        "design"
+      ]
+    },
+    {
+      "id": "db",
+      "name": "Designer B",
+      "role": "Level, concept, testing",
+      "departments": [
+        "design"
+      ]
+    },
+    {
+      "id": "pa",
+      "name": "Programmer A",
+      "role": "Struttura e multiplayer",
+      "departments": [
+        "programming"
+      ]
+    },
+    {
+      "id": "pb",
+      "name": "Programmer B",
+      "role": "Mechanics",
+      "departments": [
+        "programming"
+      ]
+    },
+    {
+      "id": "an",
+      "name": "Art Lead",
+      "role": "Lead, rigging e animazione",
+      "departments": [
+        "art"
+      ]
+    },
+    {
+      "id": "ui",
+      "name": "Art UI",
+      "role": "UI",
+      "departments": [
+        "art"
+      ]
+    },
+    {
+      "id": "en",
+      "name": "Art Env",
+      "role": "Environment (anche texture/anim)",
+      "departments": [
+        "art"
+      ]
+    },
+    {
+      "id": "tx",
+      "name": "Art Texturing",
+      "role": "Texturing, hero asset, concept (anche env/anim)",
+      "departments": [
+        "art"
+      ]
+    },
+    {
+      "id": "ch",
+      "name": "Art Character",
+      "role": "Character, concept, sculpting, texture",
+      "departments": [
+        "art"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "hunter-s-grab-rework",
+      "title": "Hunter's grab rework",
+      "department": "programming",
+      "start": "2026-12-18",
+      "end": "2026-12-30",
+      "status": "todo",
+      "assignees": [],
+      "description": "Changing how the grab interactions works, testing, fixing bugs and design follow up",
+      "tasks": []
+    },
+    {
+      "id": "chaosobj-spawner-in-scene",
+      "title": "ChaosOBJ spawner in scene",
+      "department": "design",
+      "start": "2026-12-18",
+      "end": "2026-12-30",
+      "status": "todo",
+      "assignees": [],
+      "description": "Placing spawners for chaos object",
+      "tasks": []
+    },
+    {
+      "id": "hunter-s-grab-implementation",
+      "title": "Hunter's grab implementation",
+      "department": "design",
+      "start": "2026-12-26",
+      "end": "2026-12-30",
+      "status": "todo",
+      "assignees": [],
+      "description": "Implementations of grab, testing. bugs?",
+      "tasks": []
+    },
+    {
+      "id": "importing-and-texturing-of-asset-in-game",
+      "title": "Importing and texturing of asset in gameplay",
+      "department": "art",
+      "start": "2026-12-18",
+      "end": "2026-12-30",
+      "status": "todo",
+      "assignees": [],
+      "description": "Import of assets alredy done and texturing ones in gameplay",
+      "tasks": []
+    },
+    {
+      "id": "prealpha-build",
+      "title": "PreAlpha Build",
+      "department": "programming",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "status": "todo",
+      "assignees": [],
+      "description": "",
+      "tasks": [],
+      "key": true
+    },
+    {
+      "id": "audio",
+      "title": "Audio",
+      "department": "general",
+      "start": "2027-01-01",
+      "end": "2027-01-22",
+      "status": "todo",
+      "assignees": [],
+      "description": "Creating basic audio system, finding placeholder sounds, implementing them",
+      "tasks": [
+        {
+          "id": "audio-system",
+          "title": "Audio system",
+          "department": "programming",
+          "start": "2027-01-01",
+          "end": "2027-01-22",
+          "status": "todo",
+          "assignees": [],
+          "description": "Creating a audio system and design follow up"
+        },
+        {
+          "id": "finding-audio-samples-and-insert-them",
+          "title": "Finding audio samples and insert them",
+          "department": "design",
+          "start": "2027-01-01",
+          "end": "2027-01-29",
+          "status": "todo",
+          "assignees": [],
+          "description": "Writes on GDD sounds for the game, finding free placeholder and insert them in game"
+        }
+      ]
+    },
+    {
+      "id": "import-asset-ui-per-hud",
+      "title": "Import asset UI per HUD",
+      "department": "art",
+      "start": "2026-12-18",
+      "end": "2026-12-29",
+      "status": "todo",
+      "assignees": [],
+      "description": "Definire e importare gli asset 2d della HUD, per inserirli nel gioco",
+      "tasks": []
+    },
+    {
+      "id": "polishing-basics-mechanics",
+      "title": "Polishing basics mechanics",
+      "department": "programming",
+      "start": "2027-01-22",
+      "end": "2027-02-19",
+      "status": "todo",
+      "assignees": [],
+      "description": "Polish for the basics mechanics: abilities, HUD interactions/feedback, chaos object, basics mechanic (like movement,attack,grab)",
+      "tasks": []
+    },
+    {
+      "id": "pre-polish",
+      "title": "Pre polish",
+      "department": "general",
+      "start": "2027-01-01",
+      "end": "2027-01-22",
+      "status": "todo",
+      "assignees": [],
+      "description": "Defining better what and how are the polished mechanics, and basics structures setup",
+      "tasks": [
+        {
+          "id": "defining-basics-and-weapons-polish-mecha",
+          "title": "Defining basics and weapons polish mechanics",
+          "department": "design",
+          "start": "2027-01-01",
+          "end": "2027-01-22",
+          "status": "todo",
+          "assignees": [],
+          "description": "Writing on GDD or file, polished mechanics,"
+        },
+        {
+          "id": "basic-and-symple-vfx-system",
+          "title": "Basic and symple VFX system",
+          "department": "programming",
+          "start": "2027-01-01",
+          "end": "2027-01-22",
+          "status": "todo",
+          "assignees": [],
+          "description": "Defining a basic VFX system for future uses"
+        }
+      ]
+    },
+    {
+      "id": "testing-and-balancing-basics-polished-me",
+      "title": "Testing and balancing basics polished mechanics",
+      "department": "design",
+      "start": "2027-01-22",
+      "end": "2027-02-19",
+      "status": "todo",
+      "assignees": [],
+      "description": "Testing and balancing of the polished mechanics",
+      "tasks": []
+    },
+    {
+      "id": "defining-what-will-be-the-demo",
+      "title": "Defining what will be the demo",
+      "department": "design",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "status": "todo",
+      "assignees": [],
+      "description": "",
+      "tasks": []
+    },
+    {
+      "id": "weapons-polish",
+      "title": "Weapons Polish",
+      "department": "programming",
+      "start": "2027-02-19",
+      "end": "2027-03-12",
+      "status": "todo",
+      "assignees": [],
+      "description": "Polish for the weapons and last ones",
+      "tasks": []
+    },
+    {
+      "id": "testing-and-balancing-weapons-polished-m",
+      "title": "Testing and balancing weapons polished mechanics",
+      "department": "design",
+      "start": "2027-02-19",
+      "end": "2027-03-12",
+      "status": "todo",
+      "assignees": [],
+      "description": "Polish for the weapons and last ones",
+      "tasks": []
+    },
+    {
+      "id": "demo-build",
+      "title": "Demo Build",
+      "department": "programming",
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "status": "todo",
+      "assignees": [],
+      "description": "Demo build and finish of the first phase of project",
+      "tasks": [],
+      "key": true
+    },
+    {
+      "id": "adding-tutorial",
+      "title": "Adding tutorial",
+      "department": "general",
+      "start": "2027-02-19",
+      "end": "2027-03-12",
+      "status": "todo",
+      "assignees": [],
+      "description": "Adding UI tutorial before gameplay",
+      "tasks": []
+    },
+    {
+      "id": "design-problems",
+      "title": "Design PROBLEMS",
+      "department": "design",
+      "start": "2027-03-15",
+      "end": "2027-03-15",
+      "status": "todo",
+      "assignees": [],
+      "description": "più che problemi sono compiti.",
+      "tasks": [
+        {
+          "id": "design-problems-1",
+          "title": "Organizzare un giorno di test interno, e uno in academy?",
+          "department": "design",
+          "start": "2027-03-15",
+          "end": "2027-03-15",
+          "status": "todo",
+          "assignees": [],
+          "description": ""
+        },
+        {
+          "id": "design-problems-2",
+          "title": "Self-Publishing prepare se non già creato account Steam.",
+          "department": "design",
+          "start": "2027-03-15",
+          "end": "2027-03-15",
+          "status": "todo",
+          "assignees": [],
+          "description": ""
+        },
+        {
+          "id": "design-problems-3",
+          "title": "Continuare e finire Store page per Steam, sentirsi con reparto Art.",
+          "department": "design",
+          "start": "2027-03-15",
+          "end": "2027-03-15",
+          "status": "todo",
+          "assignees": [],
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "ui-implementation",
+      "title": "UI implementation",
+      "department": "programming",
+      "start": "2027-02-19",
+      "end": "2027-03-12",
+      "status": "todo",
+      "assignees": [],
+      "description": "making wireframe for all the UI in the game, with uadio and menu settings",
+      "tasks": []
+    },
+    {
+      "id": "finish-animation-fp-tp",
+      "title": "Finish Animation FP/TP",
+      "department": "programming",
+      "start": "2027-02-19",
+      "end": "2027-03-12",
+      "status": "todo",
+      "assignees": [],
+      "description": "Finishing animations,",
+      "tasks": []
+    },
+    {
+      "id": "art-development-for-demo",
+      "title": "Art Development for Demo",
+      "department": "art",
+      "start": "2027-01-01",
+      "end": "2027-03-12",
+      "status": "todo",
+      "assignees": [],
+      "description": "",
+      "tasks": [
+        {
+          "id": "development-asset-ui",
+          "title": "Development asset UI",
+          "department": "art",
+          "start": "2027-01-01",
+          "end": "2027-02-19",
+          "status": "todo",
+          "assignees": [],
+          "description": "Define the wireframes and mockups, create the assets, and import them every now and again."
+        },
+        {
+          "id": "development-asset-3d-and-texturing",
+          "title": "Development asset 3D, and texturing",
+          "department": "art",
+          "start": "2027-01-01",
+          "end": "2027-02-26",
+          "status": "todo",
+          "assignees": [],
+          "description": "Make the assets and texture them, testing with shader for mood."
+        },
+        {
+          "id": "lights-effects-and-testing",
+          "title": "Lights, effects and testing",
+          "department": "art",
+          "start": "2027-02-14",
+          "end": "2027-03-12",
+          "status": "todo",
+          "assignees": [],
+          "description": "Define and use lighting effects, and test them within the scenes"
+        },
+        {
+          "id": "development-rigging-and-animation",
+          "title": "Development rigging and animation",
+          "department": "art",
+          "start": "2027-01-01",
+          "end": "2027-02-19",
+          "status": "todo",
+          "assignees": [],
+          "description": "Finishing the rigging of characters, and animation development."
+        }
+      ]
+    },
+    {
+      "id": "implemting-art-assets-and-testing",
+      "title": "Implemting art assets and testing",
+      "department": "design",
+      "start": "2027-01-01",
+      "end": "2027-03-12",
+      "status": "todo",
+      "assignees": [],
+      "description": "Implemting art assets and testing",
+      "tasks": []
+    }
+  ]
+}

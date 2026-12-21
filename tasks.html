@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Party Pooper · Gestione task</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="locked">
+<div class="wrap" id="app">
+  <nav class="nav">
+    <a class="brand" href="index.html"><i>PP</i><span id="brandName">Party Pooper</span></a>
+    <div class="nav-links"><a href="index.html">Timeline</a><a href="tasks.html" class="on">Gestione task</a></div>
+  </nav>
+
+  <div id="main" class="hidden">
+    <header class="top">
+      <div>
+        <div class="eyebrow">Gestione task</div>
+        <h1 id="pageTitle">Chi fa cosa</h1>
+        <p class="lede" id="lede"></p>
+      </div>
+      <div class="actions">
+        <span class="save-state" id="saveState"><span class="dot"></span><span id="saveText">Nessuna modifica</span></span>
+        <div class="menu">
+          <button class="btn primary" id="saveBtn">Salva ▾</button>
+          <div class="menu-pop" id="saveMenu">
+            <button data-act="github">Salva su GitHub<small id="ghHint"></small></button>
+            <button data-act="download">Scarica data.json<small>Da caricare a mano nel repository</small></button>
+            <hr>
+            <button data-act="import">Importa un data.json…<small>Sostituisce i dati che vedi</small></button>
+            <button data-act="settings">Impostazioni GitHub…<small>Token per salvare dal sito</small></button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div id="banners"></div>
+
+    <div class="toolbar">
+      <div class="tabs" role="tablist">
+        <button data-view="board">Bacheca</button>
+        <button data-view="list">Milestone</button>
+        <button data-view="team">Team</button>
+      </div>
+      <div class="filters">
+        <select id="fMember" aria-label="Filtra per persona"></select>
+        <input id="fSearch" type="search" placeholder="Cerca…" aria-label="Cerca">
+        <span id="fDeps" class="chips"></span>
+        <button class="btn sm primary" id="addMs">+ Milestone</button>
+      </div>
+    </div>
+
+    <section id="view-board"><div class="kanban" id="kanban"></div></section>
+    <section id="view-list" class="hidden"><div class="mlist" id="mlist"></div></section>
+    <section id="view-team" class="hidden"><div class="team" id="team"></div></section>
+  </div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+
+<dialog id="ghDialog">
+  <h3>Salvataggio su GitHub</h3>
+  <p>Serve un token personale GitHub con permesso <b>Contents: Read and write</b> solo su questo repository. Il token resta in questo browser e non finisce nel repository. Owner e repository si compilano da soli quando il sito è su GitHub Pages.</p>
+  <div class="fields">
+    <label for="ghToken">Token</label><input id="ghToken" type="password" placeholder="github_pat_…" autocomplete="off">
+    <label for="ghName">Il tuo nome</label><input id="ghName" placeholder="compare nella cronologia">
+    <label for="ghOwner">Owner</label><input id="ghOwner" placeholder="automatico">
+    <label for="ghRepo">Repository</label><input id="ghRepo" placeholder="automatico">
+    <label for="ghBranch">Branch</label><input id="ghBranch" placeholder="main">
+  </div>
+  <div class="actions" style="justify-content:flex-end">
+    <button class="btn" id="ghCancel">Annulla</button>
+    <button class="btn primary" id="ghOk">Salva impostazioni</button>
+  </div>
+</dialog>
+<input type="file" id="importFile" accept="application/json,.json" class="hidden">
+
+<script src="assets/core.js"></script>
+<script src="assets/tasks.js"></script>
+</body>
+</html>
