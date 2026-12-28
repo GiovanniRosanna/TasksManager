@@ -35,7 +35,7 @@
     },
     {
       "id": "da",
-      "name": "Designer A",
+      "name": "Riccardo",
       "role": "Level, concept, testing",
       "departments": [
         "design"
@@ -43,7 +43,7 @@
     },
     {
       "id": "db",
-      "name": "Designer B",
+      "name": "Simone Celoria",
       "role": "Level, concept, testing",
       "departments": [
         "design"
@@ -51,7 +51,7 @@
     },
     {
       "id": "pa",
-      "name": "Programmer A",
+      "name": "Vittorio",
       "role": "Struttura e multiplayer",
       "departments": [
         "programming"
@@ -59,7 +59,7 @@
     },
     {
       "id": "pb",
-      "name": "Programmer B",
+      "name": "Roberto",
       "role": "Mechanics",
       "departments": [
         "programming"
@@ -67,7 +67,7 @@
     },
     {
       "id": "an",
-      "name": "Art Lead",
+      "name": "Mauro",
       "role": "Lead, rigging e animazione",
       "departments": [
         "art"
@@ -75,7 +75,7 @@
     },
     {
       "id": "ui",
-      "name": "Art UI",
+      "name": "Giulia",
       "role": "UI",
       "departments": [
         "art"
@@ -83,7 +83,7 @@
     },
     {
       "id": "en",
-      "name": "Art Env",
+      "name": "Lorenzo",
       "role": "Environment (anche texture/anim)",
       "departments": [
         "art"
@@ -91,7 +91,7 @@
     },
     {
       "id": "tx",
-      "name": "Art Texturing",
+      "name": "Simone Colli",
       "role": "Texturing, hero asset, concept (anche env/anim)",
       "departments": [
         "art"
@@ -99,7 +99,7 @@
     },
     {
       "id": "ch",
-      "name": "Art Character",
+      "name": "Mirko",
       "role": "Character, concept, sculpting, texture",
       "departments": [
         "art"
