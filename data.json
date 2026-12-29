@@ -4,7 +4,7 @@
     "name": "Party Pooper",
     "subtitle": "Timeline e task manager"
   },
-  "updatedAt": "2026-12-29T09:36:23",
+  "updatedAt": "2026-12-29T09:40:32",
   "departments": [
     {
       "id": "general",
@@ -474,6 +474,17 @@
           "description": "Creazione pagine social (account PB), e gestione landing page"
         }
       ]
+    },
+    {
+      "id": "ms-oph40q",
+      "title": "Preparazione materiale pagina STEAM",
+      "department": "general",
+      "start": "2027-01-01",
+      "end": "2027-01-17",
+      "status": "todo",
+      "assignees": [],
+      "description": "Prepare materiale per la landing page di steam.",
+      "tasks": []
     }
   ]
 }
