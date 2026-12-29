@@ -4,7 +4,7 @@
     "name": "Party Pooper",
     "subtitle": "Timeline e task manager"
   },
-  "updatedAt": "2026-12-29T09:40:32",
+  "updatedAt": "2026-12-29T09:45:53",
   "departments": [
     {
       "id": "general",
@@ -484,7 +484,28 @@
       "status": "todo",
       "assignees": [],
       "description": "Prepare materiale per la landing page di steam.",
-      "tasks": []
+      "tasks": [
+        {
+          "id": "t-7ze7zp",
+          "title": "Elevator PITCH, Description, Requisiti minimi (profiling)",
+          "department": "design",
+          "start": "2027-01-01",
+          "end": "2027-01-17",
+          "status": "todo",
+          "assignees": [],
+          "description": ""
+        },
+        {
+          "id": "t-tglohy",
+          "title": "Preparazione asset per la landing page",
+          "department": "art",
+          "start": "2027-01-01",
+          "end": "2027-01-17",
+          "status": "todo",
+          "assignees": [],
+          "description": ""
+        }
+      ]
     }
   ]
 }
