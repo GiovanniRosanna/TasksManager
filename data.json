@@ -4,7 +4,7 @@
     "name": "Party Pooper",
     "subtitle": "Timeline e task manager"
   },
-  "updatedAt": "2026-12-29T09:31:40",
+  "updatedAt": "2026-12-29T09:36:01",
   "departments": [
     {
       "id": "general",
@@ -452,7 +452,28 @@
       "status": "todo",
       "assignees": [],
       "description": "",
-      "tasks": []
+      "tasks": [
+        {
+          "id": "t-v3j1di",
+          "title": "Dev-Log",
+          "department": "",
+          "start": "2027-01-18",
+          "end": "2027-03-05",
+          "status": "todo",
+          "assignees": [],
+          "description": "Creazione pagine social (account DEV-Log), e 5 video preparati settimanalmente, 1 ogni di"
+        },
+        {
+          "id": "t-ftjh0q",
+          "title": "Pubblicità/Annunci",
+          "department": "",
+          "start": "2027-02-22",
+          "end": "2027-03-26",
+          "status": "todo",
+          "assignees": [],
+          "description": "Creazione pagine social (account PB), e gestione landing page"
+        }
+      ]
     }
   ]
 }
