@@ -4,7 +4,7 @@
     "name": "Party Pooper",
     "subtitle": "Timeline e task manager"
   },
-  "updatedAt": "2026-12-28T15:39:56",
+  "updatedAt": "2026-12-29T09:31:40",
   "departments": [
     {
       "id": "general",
@@ -441,6 +441,17 @@
       "status": "todo",
       "assignees": [],
       "description": "Implemting art assets and testing",
+      "tasks": []
+    },
+    {
+      "id": "ms-tl4234",
+      "title": "Marketing",
+      "department": "general",
+      "start": "2027-01-18",
+      "end": "2027-03-26",
+      "status": "todo",
+      "assignees": [],
+      "description": "",
       "tasks": []
     }
   ]
